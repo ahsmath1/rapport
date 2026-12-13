@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Rapport Scolaire — تقرير مدرسي",
+  "short_name": "Rapport Scolaire",
+  "description": "Rédaction de rapports scolaires en arabe et en français.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102b46",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
